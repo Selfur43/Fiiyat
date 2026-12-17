@@ -1,0 +1,1 @@
+Direct-selection UX replaces canonical identity entry. All five pages included. Unit tests cover underlying parsing and pipeline; actual Streamlit browser and proprietary source acceptance tests are pending. Not certified production-ready.
