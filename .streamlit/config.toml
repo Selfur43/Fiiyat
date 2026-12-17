@@ -1,2 +1,3 @@
 [server]
-maxUploadSize=100
+maxUploadSize = 200
+maxMessageSize = 200
